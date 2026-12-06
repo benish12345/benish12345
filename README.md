@@ -1,6 +1,6 @@
 <!--
   Benish Sehar | Artificial Intelligence Student | Python | C++ | Java | Machine Learning | DSA | OOP | Streamlit | Next.js | Islamabad, Pakistan
-  README developed by Syed Muhammad Tayyab
+  
 -->
 
 <div align="center">
@@ -15,7 +15,7 @@
 <img src="https://komarev.com/ghpvc/?username=benish12345&style=for-the-badge&color=7e15f7&label=PROFILE+VIEWS" alt="Profile views"/>
 <img src="https://img.shields.io/github/followers/benish12345?style=for-the-badge&color=7e15f7&labelColor=0d1117" alt="Followers"/>
 
-<sub>✨ Developed by <a href="https://github.com/Syed-Muhammad-Tayyab">Syed Muhammad Tayyab</a></sub>
+
 
 </div>
 
